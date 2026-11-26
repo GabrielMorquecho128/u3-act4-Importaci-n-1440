@@ -1,0 +1,7 @@
+﻿numero_cuenta,titular,fecha_apertura,saldo_actual,tasa_interes_anual,movimientos_mes,tipo_cuenta,estado,tarjeta_debito,banco
+1111,Ana,2020-01-15,45000,5.5,12,Digital,Activa,True,Banamex
+2222,Luis,2019-05-20,120000,6.0,8,Tradicional,Activa,True,BBVA
+3333,Sofia,2021-08-10,15000,5.0,15,Digital,Activa,True,Santander
+4444,Carlos,2022-03-05,80000,6.5,5,Premium,Activa,True,Banamex
+5555,Maria,2018-11-30,200000,7.0,20,Premium,Activa,True,BBVA
+6666,Jorge,2023-02-14,5000,4.5,25,Basica,Bloqueada,False,Santander
